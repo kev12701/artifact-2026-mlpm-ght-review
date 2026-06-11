@@ -1,0 +1,91 @@
+Start parsing GDSTK files.
+Layout Size: w=4294962 h=2001500
+Pattern Size: w=1857 h=1820
+  layer 1 contains 1996024 polygons
+ == GDSTK parsing elapsed 1.98767 sec
+  [RSS] current 1472.79 MiB, peak 1472.79 MiB
+
+Layout layer statistics
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio    CompactCorners
+0(1:0)               1996024      30135078       15.10        36.73%          27935655
+Total                1996024      30135078       15.10        36.73%          27935655
+Dataset statistics collection elapsed 0.149585 sec
+  [RSS] current 1472.79 MiB, peak 1472.79 MiB
+Pattern feature table construction elapsed 6.6809e-05 sec
+  [RSS] current 1472.79 MiB, peak 1472.79 MiB
+
+Pattern polygon statistics
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio   #PatternCorners
+0(1:0)                     4            26        6.50        75.00%                17
+Total                      4            26        6.50        75.00%                17
+
+Pattern GHT feature statistics
+  Total GHT features after transform/filtering: 136
+Layer                GHTFeatures
+0(1:0)                       136
+
+Pattern transform feature filtering
+Transform         PatternCorners    AfterFuzzyFilter       GHTFeatures
+T0/R0                         17                  17                17
+T1/R90                        17                  17                17
+T2/R180                       17                  17                17
+T3/R270                       17                  17                17
+T4/MX+R0                      17                  17                17
+T5/MX+R90                     17                  17                17
+T6/MX+R180                    17                  17                17
+T7/MX+R270                    17                  17                17
+  Note: PatternCorners are counted after enabled transforms and true-corner clipping; AfterFuzzyFilter removes edge-move-excluded corners; GHTFeatures are the actual features inserted into the feature table.
+Pattern statistics collection elapsed 1.3128e-05 sec
+  [RSS] current 1472.79 MiB, peak 1472.79 MiB
+
+Matching configuration
+  Threads: 1
+  true_corner: on, exact_match: on, edge_move: off, exact verification: on
+  Pattern cell: TOP, layout cell: TOP
+  Pattern layers: 1:0
+  Target layers: 1:0
+Layout corner extraction elapsed 0.724659 sec
+  [RSS] current 1536.32 MiB, peak 1597.13 MiB
+
+Layout layer statistics with extracted GHT corners
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio    CompactCorners #ExtractedCorners
+0(1:0)               1996024      30135078       15.10        36.73%          27935655             42622
+Total                1996024      30135078       15.10        36.73%          27935655             42622
+Extracted-corner statistics collection elapsed 1.0205e-05 sec
+  [RSS] current 1536.32 MiB, peak 1597.13 MiB
+Exact layout metadata reused from corner extraction: 1996024 polygons, spatial index build elapsed 0.0539125 sec
+  [RSS] current 1558.49 MiB, peak 1597.13 MiB
+Layer task build elapsed 4.6845e-05 sec
+  [RSS] current 1558.49 MiB, peak 1597.13 MiB
+Matching order:
+  order 0: layer 0, layout corners 42622, required votes 17, effective features 17, transform masks 8
+
+========= Processing ordered layer 0 (layout layer 0, corners 42622, required votes 17) =========
+Single-layer sparse GHT used 8 transform seed groups with 136 pattern-only seed offsets, emitted 48511 sparse votes and kept 85 anchors.
+  seed xform multiplicity avg 1.65, max 4, repeated 40/136.
+Exact candidate-window verification scanned 731377 layout polygons, tested 731377 polygon-candidate boxes, hit 906 overlaps across 85 transform windows in 0.030017 sec.
+Exact verification elapsed: 0.0300378 sec
+Matching elapsed: 0.813962 sec
+GHT potential anchors: 85
+Final results: 85 points
+
+================ Summary ================
+Stage                            Time(s)             RSS         PeakRSS
+GDSTK parsing                      1.988     1472.79 MiB     1472.79 MiB
+Pattern build                      0.000     1472.79 MiB     1472.79 MiB
+Layout corner extraction           0.725     1536.32 MiB     1597.13 MiB
+Exact spatial index build          0.054     1558.49 MiB     1597.13 MiB
+Layer task build                   0.000     1558.49 MiB     1597.13 MiB
+GHT/exact matching                 0.035     1560.27 MiB     1597.13 MiB
+----------------------------------------
+Setup/extraction                   0.780
+GHT voting                         0.004
+Anchor handoff/filter              0.000
+Result collection                  0.000
+Exact verification                 0.030
+Other matching overhead            0.000
+Accounted subtotal                 0.814
+Matching total                     0.814
+GHT potential anchors                 85
+Final points                          85
+=========================================

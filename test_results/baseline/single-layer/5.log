@@ -1,0 +1,89 @@
+Start parsing GDSTK files.
+Layout Size: w=1081818 h=650988
+Pattern Size: w=921 h=931
+  layer 1 contains 661056 polygons
+ == GDSTK parsing elapsed 0.56472 sec
+  [RSS] current 579.07 MiB, peak 579.07 MiB
+
+Layout layer statistics
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio    CompactCorners
+0(1:0)                661056       3463424        5.24        84.51%           1787456
+Total                 661056       3463424        5.24        84.51%           1787456
+Dataset statistics collection elapsed 0.0166334 sec
+  [RSS] current 579.07 MiB, peak 579.07 MiB
+Pattern feature table construction elapsed 1.9271e-05 sec
+  [RSS] current 579.07 MiB, peak 579.07 MiB
+
+Pattern polygon statistics
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio   #PatternCorners
+0(1:0)                     1             8        8.00         0.00%                 8
+Total                      1             8        8.00         0.00%                 8
+
+Pattern GHT feature statistics
+  Total GHT features after transform/filtering: 8
+Layer                GHTFeatures
+0(1:0)                         8
+
+Pattern transform feature filtering
+Transform         PatternCorners    AfterFuzzyFilter       GHTFeatures
+T0/R0                          8                   8                 8
+  Note: PatternCorners are counted after enabled transforms and true-corner clipping; AfterFuzzyFilter removes edge-move-excluded corners; GHTFeatures are the actual features inserted into the feature table.
+Pattern statistics collection elapsed 6.451e-06 sec
+  [RSS] current 579.07 MiB, peak 579.07 MiB
+
+Matching configuration
+  Threads: 1
+  true_corner: off, exact_match: off, edge_move: off, exact verification: off
+  Pattern cell: pattern_five, layout cell: TOP
+  Pattern layers: 1:0
+  Target layers: 1:0
+Layout GHT-corner extraction elapsed 0.0140437 sec
+  [RSS] current 582.47 MiB, peak 582.47 MiB
+
+Layout layer statistics with extracted GHT corners
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio    CompactCorners #ExtractedCorners
+0(1:0)                661056       3463424        5.24        84.51%           1787456            102400
+Total                 661056       3463424        5.24        84.51%           1787456            102400
+Extracted-corner statistics collection elapsed 7.908e-06 sec
+  [RSS] current 582.47 MiB, peak 582.47 MiB
+Layer task build elapsed 6.794e-06 sec
+  [RSS] current 582.47 MiB, peak 582.47 MiB
+Matching order:
+  order 0: layer 0, layout corners 102400, required votes 8, effective features 8, transform masks 1
+
+========= Processing ordered layer 0 (layout layer 0, corners 102400, required votes 8) =========
+Initial layer backend: standard GHT voting
+Initial standard voting emitted 102400 hash updates (102400 logical votes).
+Table build elapsed: 0.014044 sec (layout GHT-corner extraction 0.014044 sec, exact grid index 0.000000 sec)
+GHT voting elapsed: 0.004472 sec
+Exact verification elapsed: -- (disabled)
+Matching core elapsed: 0.007741 sec
+Matching elapsed: 0.021792 sec
+GHT potential anchors: 12800
+Final results: 12800 points
+
+================ Summary ================
+Stage                            Time(s)             RSS         PeakRSS
+GDSTK parsing                      0.565      579.07 MiB      579.07 MiB
+Pattern build                      0.000      579.07 MiB      579.07 MiB
+Layout GHT-corner extraction       0.014      582.47 MiB      582.47 MiB
+Layer task build                   0.000      582.47 MiB      582.47 MiB
+GHT/exact matching                 0.008      595.70 MiB      596.70 MiB
+----------------------------------------
+Table build                     0.014044
+  Layout GHT-corner extract     0.014044
+  Exact grid index              0.000000
+Layer task prep                 0.000007
+Matching setup                  0.000738
+GHT voting                      0.004472
+Anchor handoff/filter           0.000000
+Result collection               0.001427
+Exact verification                    --
+Other matching overhead         0.001105
+Accounted subtotal              0.021792
+Matching total                  0.021792
+----------------------------------------
+Table metrics: build=0.014044 voting=0.004472 potential=12800 res=12800 verify=-- total=0.021792
+GHT potential anchors              12800
+Final points                       12800
+=========================================

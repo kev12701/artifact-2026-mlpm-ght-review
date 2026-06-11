@@ -1,0 +1,78 @@
+Start parsing GDSTK files.
+Layout Size: w=1081818 h=650988
+Pattern Size: w=782 h=779
+  layer 1 contains 661056 polygons
+ == GDSTK parsing elapsed 0.825502 sec
+  [RSS] current 577.70 MiB, peak 577.70 MiB
+
+Layout layer statistics
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio    CompactCorners
+0(1:0)                661056       3463424        5.24        84.51%           1787456
+Total                 661056       3463424        5.24        84.51%           1787456
+Dataset statistics collection elapsed 0.0209561 sec
+  [RSS] current 577.70 MiB, peak 577.70 MiB
+Pattern feature table construction elapsed 2.7413e-05 sec
+  [RSS] current 577.70 MiB, peak 577.70 MiB
+
+Pattern polygon statistics
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio   #PatternCorners
+0(1:0)                     2            12        6.00        50.00%                 9
+Total                      2            12        6.00        50.00%                 9
+
+Pattern GHT feature statistics
+  Total GHT features after transform/filtering: 9
+Layer                GHTFeatures
+0(1:0)                         9
+
+Pattern transform feature filtering
+Transform         PatternCorners    AfterFuzzyFilter       GHTFeatures
+T0/R0                          9                   9                 9
+  Note: PatternCorners are counted after enabled transforms and true-corner clipping; AfterFuzzyFilter removes edge-move-excluded corners; GHTFeatures are the actual features inserted into the feature table.
+Pattern statistics collection elapsed 9.673e-06 sec
+  [RSS] current 577.70 MiB, peak 577.70 MiB
+
+Matching configuration
+  Threads: 1
+  true_corner: off, exact_match: off, edge_move: off, exact verification: off
+  Pattern cell: pattern_seven, layout cell: TOP
+  Pattern layers: 1:0
+  Target layers: 1:0
+Layout corner extraction elapsed 0.0207849 sec
+  [RSS] current 579.62 MiB, peak 579.62 MiB
+
+Layout layer statistics with extracted GHT corners
+Layer              #Polygons     #Vertices     Avg V/P    Rect Ratio    CompactCorners #ExtractedCorners
+0(1:0)                661056       3463424        5.24        84.51%           1787456            115200
+Total                 661056       3463424        5.24        84.51%           1787456            115200
+Extracted-corner statistics collection elapsed 1.0295e-05 sec
+  [RSS] current 579.62 MiB, peak 579.62 MiB
+Layer task build elapsed 8.331e-06 sec
+  [RSS] current 579.62 MiB, peak 579.62 MiB
+Matching order:
+  order 0: layer 0, layout corners 115200, required votes 9, effective features 9, transform masks 1
+
+========= Processing ordered layer 0 (layout layer 0, corners 115200, required votes 9) =========
+Initial layer backend: standard GHT voting
+Initial standard voting emitted 115200 hash updates (115200 logical votes).
+Matching elapsed: 0.0307403 sec
+GHT potential anchors: 12800
+Final results: 12800 points
+
+================ Summary ================
+Stage                            Time(s)             RSS         PeakRSS
+GDSTK parsing                      0.826      577.70 MiB      577.70 MiB
+Pattern build                      0.000      577.70 MiB      577.70 MiB
+Layout corner extraction           0.021      579.62 MiB      579.62 MiB
+Layer task build                   0.000      579.62 MiB      579.62 MiB
+GHT/exact matching                 0.010      592.97 MiB      593.97 MiB
+----------------------------------------
+Setup/extraction                   0.022
+GHT voting                         0.007
+Anchor handoff/filter              0.000
+Result collection                  0.002
+Other matching overhead            0.000
+Accounted subtotal                 0.031
+Matching total                     0.031
+GHT potential anchors              12800
+Final points                       12800
+=========================================
